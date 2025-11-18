@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora RPN Glass</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <div class="main-wrapper">
+      <div class="calculator">
+        <div class="display">
+          <input type="text" id="visor" readonly placeholder="0" />
+        </div>
+
+        <div class="buttons-grid">
+          <button id="btn-limpar" class="action-btn">AC</button>
+          <button id="btn-apagar" class="action-btn">⌫</button>
+          <button class="btn-calc action-btn" value="(">(</button>
+          <button class="btn-calc action-btn" value=")">)</button>
+
+          <button class="btn-calc" value="7">7</button>
+          <button class="btn-calc" value="8">8</button>
+          <button class="btn-calc" value="9">9</button>
+          <button class="btn-calc operator-btn" value="/">÷</button>
+
+          <button class="btn-calc" value="4">4</button>
+          <button class="btn-calc" value="5">5</button>
+          <button class="btn-calc" value="6">6</button>
+          <button class="btn-calc operator-btn" value="*">×</button>
+
+          <button class="btn-calc" value="1">1</button>
+          <button class="btn-calc" value="2">2</button>
+          <button class="btn-calc" value="3">3</button>
+          <button class="btn-calc operator-btn" value="-">-</button>
+
+          <button class="btn-calc" value=".">.</button>
+          <button class="btn-calc" value="0">0</button>
+          <button id="btn-igual" class="span-two result-btn">=</button>
+          <button class="btn-calc operator-btn" value="+">+</button>
+        </div>
+      </div>
+
+      <div class="log-section">
+        <button id="btn-toggle-log">Ver Histórico</button>
+        <div id="log-container" style="display: none">
+          <h3>Histórico de Cálculos</h3>
+          <ul id="log-lista"></ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
